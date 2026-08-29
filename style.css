@@ -1,5 +1,6 @@
 #hub ul{
-    color: whitesmoke;
+  text-decoration: double;
+    color: blue;
     display: flex;
     justify-content: space-between;
     box-shadow: 5px 5px 5px red;
@@ -7,6 +8,7 @@
     width: 200vh;
     float: right;
     background-color: black;
+    text-shadow: 0 0 20px rgb(253, 253, 253);
      /* transition: box-shadow 0.2s ease-in-out;  */
 }
 h1{
@@ -19,15 +21,45 @@ h1{
     width: 90vh; 
     text-align: end;
     color: whitesmoke;
-    position: static;
+    position: relative;
     border-radius: 20%;
+    filter: drop-shadow(0 0 15px aqua);
+    transition: transform 8s ease-in-out;
+    transform: translateY(-9px);
+    animation-fill-mode: both;
+     transform: scale(-1.0,); 
+     
  } 
+ .counter-display{
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 15px 0;
+  color: red;
+ }
+ #like-btn{
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transfom 0.1 ease;
+  text-shadow: 0 0 10px blue;
+  transform: translate(10px);
+ }
 /* h2{ */
     /* margin: 2%; */
 /* } */
-p{
-
+#like-btn:hover{
+  cursor: pointer;
+  transform: scale(1.08);
 }
+.counter-display{
+  transform: translate(8vh);
+}
+
 .three{
     align-items: center;
     text-align: center;
@@ -37,23 +69,111 @@ p{
     flex-direction: column-reverse;
 
 }
+/* Button styling */
+.btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+/* Hover effect */
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* Click animation effect */
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Styled liked state */
+.btn.liked {
+  background-color: #28a745;
+}
+
 p{
     width: 110vh;
     float: right;
 
 }
-#more p{
+#para{
+  text-shadow: 0 0 15px aqua;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: aqua;
+  transform: scale(1.0);
+
+}
+
+#About{
+  border: 3px aqua solid;
+  width: 160vh;
+  border-radius: 30px;
+  transition: transform 8s ease-in-out;
+  transform: translateY(25px);
+}
+
+#About img{
+  border-radius: 40px;
+  filter: drop-shadow(0 0 15px aqua);
+  
+}
+#About p{
     width: 110vh;
     float: right;
+    
+   
+}
+.thing{
+  margin: 10px;
+
 }
 #things{
+  background-color: black;
+  height: 100%;
+  border-radius: 30px;
+  box-shadow:0 10px 10px red;
     display: flex;
-    padding: 2%;
+    padding: 6%;
     align-content: center;
+    transition: transform 8s ease-in-out;
+    transform: translateY(-9px);
+    border: 3px black solid;
+    filter: drop-shadow(0 0 15px aqua);
+    border: 1px aqua solid;
+    justify-content: space-between;
+    margin: auto;
+}
+.img:hover{
+  transform: translateY(90px);
+  
+}
+#btn1{
+  color: red;
+  padding: 2%;
+  width: 940px;
+  
 }
 h6{
     padding: 4%;
     border: 2px 2px 2px solid;
+    text-shadow: 0 0 10px white;
+     transition: transform 8s ease-in-out;
+    transform: translateY(10px);
+    filter: drop-shadow(0 0 15px aqua);
+    
+}
+
+#whole{
+  background-color: #1a1a1a;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: white;
+  text-shadow: 0 0 20px aqua;
 }
 .site-footer {
   background-color: #1a1a1a;
@@ -149,3 +269,4 @@ h6{
   font-size: 12px;
   color: #707070;
 }
+
