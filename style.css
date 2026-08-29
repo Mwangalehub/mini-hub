@@ -25,10 +25,8 @@ h1{
     border-radius: 20%;
     filter: drop-shadow(0 0 15px aqua);
     transition: transform 8s ease-in-out;
-    transform: translateY(-9px);
-    animation-fill-mode: both;
-     transform: scale(-1.0,); 
-     
+    /* transform: translateY(-9px); */
+     transform:scal
  } 
  .counter-display{
   font-size: 2rem;
@@ -69,32 +67,7 @@ h1{
     flex-direction: column-reverse;
 
 }
-/* Button styling */
-.btn {
-  background-color: #007bff;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  font-size: 16px;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: background 0.2s ease, transform 0.1s ease;
-}
 
-/* Hover effect */
-.btn:hover {
-  background-color: #0056b3;
-}
-
-/* Click animation effect */
-.btn:active {
-  transform: scale(0.95);
-}
-
-/* Styled liked state */
-.btn.liked {
-  background-color: #28a745;
-}
 
 p{
     width: 110vh;
@@ -122,6 +95,7 @@ p{
   border-radius: 40px;
   filter: drop-shadow(0 0 15px aqua);
   
+  
 }
 #About p{
     width: 110vh;
@@ -148,9 +122,11 @@ p{
     border: 1px aqua solid;
     justify-content: space-between;
     margin: auto;
+  
 }
 .img:hover{
   transform: translateY(90px);
+    
   
 }
 #btn1{
